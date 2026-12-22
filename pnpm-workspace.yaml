@@ -1,4 +1,7 @@
 allowBuilds:
   "@parcel/watcher": false
   lefthook: true
+
+minimumReleaseAgeExclude:
+  - "@publira/*"
 savePrefix: ""
