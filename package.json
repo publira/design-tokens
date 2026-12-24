@@ -41,8 +41,8 @@
     "eslint-plugin-github": "6.1.2",
     "eslint-plugin-sonarjs": "4.2.3",
     "lefthook": "2.3.3",
-    "oxfmt": "0.83.0",
-    "oxlint": "1.98.0",
+    "oxfmt": "0.84.0",
+    "oxlint": "1.99.0",
     "style-dictionary": "5.8.1",
     "tailwindcss": "4.3.5",
     "ultracite": "8.4.0"
