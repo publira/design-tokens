@@ -45,7 +45,7 @@
     "oxlint": "1.100.0",
     "style-dictionary": "5.8.1",
     "tailwindcss": "4.3.5",
-    "ultracite": "8.4.2"
+    "ultracite": "8.4.3"
   },
   "peerDependencies": {
     "tailwindcss": "^4.0.0"
